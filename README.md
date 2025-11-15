@@ -151,3 +151,4 @@ This ensures all packages are compatible with Expo SDK 54.
 - Session persists across app restarts
 - Changes made by admin are immediately visible to all users
 
+# campus_connect
